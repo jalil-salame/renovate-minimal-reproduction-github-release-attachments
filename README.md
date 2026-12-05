@@ -25,7 +25,7 @@ newVersion = 0.18.2
 ## Update String
 
 ```sh
-VERSION=cargo-deny@0ea3ced1541ae7a06487dbe723a95d809dbe964891fb5ec704227bd8e7fc33e0 # 0.18.1
+VERSION=cargo-deny@0663e0b464dfd6a1a04dca5d43bf60ab73272fd335761499ba8346faee27c0d0 # 0.22.3
 ```
 
 ## Link to the Renovate issue or Discussion
